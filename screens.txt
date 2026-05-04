@@ -1,0 +1,19 @@
+1)login screen
+2)welcome Screen
+3)home screen
+4)Schedules/Maintenance screen
+5)Scheduleform screen
+6)Updateprogress screen
+7)EquipmentScreen screen
+8)Add/Edit Equipment screen
+9)Calibrationscreen Screen
+10)Schedule Calibration screen
+11)UpdateCalibrationlog
+12)Reportscreen screen
+13)Reportscr screen
+14)Supportscreen screen
+15)mail screen
+16)Userscr SCreen
+17)Add/Drop Userscr screen
+18)Announcementscr screen
+19)addannouncement Screen
